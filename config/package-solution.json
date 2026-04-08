@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "projet-property-pan-client-side-solution",
+    "id": "b66f31a6-cf5b-41a5-b1a5-d151310be22b",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "projet-property-pan description"
+      },
+      "longDescription": {
+        "default": "projet-property-pan description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "projet-property-pan Feature",
+        "description": "The feature that activates elements of the projet-property-pan solution.",
+        "id": "5e26e06b-67cd-4aaa-9a27-d454f0bdfa03",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/projet-property-pan.sppkg"
+  }
+}

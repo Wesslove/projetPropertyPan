@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.21.1",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "projet-property-pan",
+    "libraryId": "b66f31a6-cf5b-41a5-b1a5-d151310be22b",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "projet-property-pan",
+    "solutionShortDescription": "projet-property-pan description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}
