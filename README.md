@@ -48,7 +48,7 @@ gulp serve
 ```
 
 2. Ouvrir la page de workbench configuree dans `config/serve.json` :
-   `https://infotecline.sharepoint.com/sites/Web-IFT/_layouts/workbench.aspx`
+   `https://mine.sharepoint.com/sites/Web-IFT/_layouts/workbench.aspx`
 
 3. Ajouter la WebPart **PropertyPaneDemo** sur la page.
 
